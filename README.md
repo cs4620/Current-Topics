@@ -6,6 +6,19 @@ These are the topics we are going to cover in class each day. Links to [example 
 ---
 ---
 
+# Day 25 - November 24 (👟Sprint 11)
+
+## Topics briefly covered
+- We discussed resources to gain mastery, including [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html) and [The Book of Shaders](https://thebookofshaders.com/)
+
+
+
+
+
+<br/><br/>
+---
+---
+
 # Day 24 - November 19 - Rasterizing Multiple Objects and Navigation [Rasterizing] (🧑‍🏫Lecture 15)
 
 
