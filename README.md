@@ -6,7 +6,22 @@ These are the topics we are going to cover in class each day. Links to [example 
 ---
 ---
 
-# Day 25 - November 24 (👟Sprint 11)
+# Day 26 - December 1 (👟Sprint 11)
+
+## Topics briefly covered
+- We discussed photon mapping and its use in the film Tangled
+- We discussed the expectations for the final presentations
+- We talked about the upcoming extra credit assignment
+
+
+
+
+
+<br/><br/>
+---
+---
+
+# Day 25 - November 24 (👟Sprint 10)
 
 ## Topics briefly covered
 - We discussed resources to gain mastery, including [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html) and [The Book of Shaders](https://thebookofshaders.com/)
