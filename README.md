@@ -6,6 +6,69 @@ These are the topics we are going to cover in class each day. Links to [example 
 ---
 ---
 
+# Day 29 - December 10 - Rasterizing Special Effects [Rasterizing] (🧑‍🏫Lecture 16)
+
+
+# 💡New Idea: Frame-rate independent movement
+
+# 💡New Idea: Mouse Capture
+
+
+# 💡New Idea: Adding transparency in images
+- Handling transparency
+  - `discard`
+
+
+# 💡New Idea: Adding a background
+- Create two triangles that cover clipping space (remember the first day of rasterizing)
+- Disable the depth test
+- Draw the background on top and ground below
+
+# 💡New Idea: Adding a UI
+
+- After everything has run, again disable the depth test
+- Use the triangles covering clipping space to draw the UI
+
+<br/><br/>
+---
+---
+
+# Day 28 - December 8 (👟Sprint 12)
+
+## Topics briefly covered
+- Ambient occlusion
+
+<br/><br/>
+---
+---
+
+# Day 27 - December 03 - Textures & Billboards [Rasterizing] (🧑‍🏫Lecture 16)
+
+# 💡New Idea: Using images in shaders
+
+- Adding textures to the GPU
+- Binding texture as runtime
+- Adding texture pointser to fragment shaders
+- Sampling textures
+- Updating UVs so textures don't stretch on walls
+  
+# 💡New Idea: Billboarding Sprites
+- For billboarded sprites, the sprite always looks at the camera
+- This gives the illusion of a 3D object because you never see it on edge
+- To billboard, first calculate the vector offset between the camera and the object
+- Find the arctangent
+- Use that angle to find the new right and forward vectors for the object
+- Update the model to world matrix with those vectors as the new basis
+
+
+
+
+
+<br/><br/>
+---
+---
+
+
 # Day 26 - December 1 (👟Sprint 11)
 
 ## Topics briefly covered
